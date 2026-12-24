@@ -1,4 +1,4 @@
-package com.example.animationrenderer
+package com.example.animationrenderer.effects
 
 import android.content.Context
 import android.opengl.GLES20
